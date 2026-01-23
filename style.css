@@ -79,6 +79,12 @@ h1 {
   color: #666;
 }
 
+.index-sep {
+  margin: 0 0.35em;
+  color: #ccc;
+  font-size: 0.75rem;
+}
+
 /* ——— play ——— */
 .result {
   font-size: 1rem;
